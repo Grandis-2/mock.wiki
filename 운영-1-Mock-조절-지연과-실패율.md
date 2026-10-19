@@ -1,4 +1,4 @@
-> 저장소 [`docs/operations.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/operations.md) 「1. Mock 조절: 지연과 실패율」의 사본입니다(커밋 `4f0074e` 기준). 고칠 때는 저장소 파일을 고치는 PR로 하고, 위키는 다시 옮겨 적습니다.
+> 저장소 [`docs/operations.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/operations.md) 「1. Mock 조절: 지연과 실패율」의 사본입니다(커밋 `f2ef751` 기준). 고칠 때는 저장소 파일을 고치는 PR로 하고, 위키는 다시 옮겨 적습니다.
 
 재기동 없이 바꿉니다. 시연에서 쓰는 조작 패널입니다.
 
