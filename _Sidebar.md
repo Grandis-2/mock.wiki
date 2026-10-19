@@ -16,4 +16,3 @@
   - [5. 시연 대본](운영-5-시연-대본)
   - [6. 예상 질문](운영-6-예상-질문)
 - [빌드 · 배포](빌드-배포)
-- [README (저장소)](https://github.com/Grandis-2/mock/blob/epic/NV-1/README.md)
