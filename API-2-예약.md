@@ -1,5 +1,13 @@
 > 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「2. 예약」의 사본입니다(커밋 `4f0074e` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
+**목차**
+
+- [2-1. 예약 등록: POST /external/reservations](#2-1-예약-등록-post-externalreservations)
+- [2-2. 원장 목록 조회: GET /external/reservations](#2-2-원장-목록-조회-get-externalreservations)
+- [2-3. 번호로 단건 조회: GET /external/reservations/{externalNumber}](#2-3-번호로-단건-조회-get-externalreservationsexternalnumber)
+- [2-4. 키로 등록 상태 조회: GET /external/reservations/by-key/{externalKey}](#2-4-키로-등록-상태-조회-get-externalreservationsby-keyexternalkey)
+- [2-5. 예약 취소: POST /external/cancellations](#2-5-예약-취소-post-externalcancellations)
+
 ## 2-1. 예약 등록: POST /external/reservations
 
 ### 요구사항

@@ -1,5 +1,10 @@
 > 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「4. 설정」의 사본입니다(커밋 `4f0074e` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
+**목차**
+
+- [4-1. 설정 조회: GET /external/config](#4-1-설정-조회-get-externalconfig)
+- [4-2. 설정 변경: PUT /external/config](#4-2-설정-변경-put-externalconfig)
+
 ## 4-1. 설정 조회: GET /external/config
 
 ### 요구사항

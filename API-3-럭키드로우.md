@@ -1,5 +1,11 @@
 > 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「3. 럭키드로우」의 사본입니다(커밋 `4f0074e` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
+**목차**
+
+- [3-1. 응모: POST /external/draw-entries](#3-1-응모-post-externaldraw-entries)
+- [3-2. 회차 조회: GET /external/draws/{drawId}](#3-2-회차-조회-get-externaldrawsdrawid)
+- [3-3. 추첨: POST /external/draws/{drawId}/draw](#3-3-추첨-post-externaldrawsdrawiddraw)
+
 본 서비스가 응모비 결제를 마친 응모를 한 건씩 받아 쌓고, 마감 뒤 요청을 받으면 그 가운데 당첨 인원만큼 무작위로 뽑습니다. 부르는 쪽은 본 서비스 worker(`draw-register` 큐)이고, 이 장은 본 서비스 계약 `contracts/draw-entry-sync.md`의 「Mock 담당과 정할 것」에 대한 답입니다.
 
 ```text
