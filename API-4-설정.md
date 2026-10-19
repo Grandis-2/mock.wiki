@@ -1,4 +1,4 @@
-> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「4. 설정」의 사본입니다(커밋 `f2ef751` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
+> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) 「4. 설정」의 사본입니다(커밋 `3d7490f` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
 **목차**
 
@@ -61,7 +61,7 @@ Accept: application/json
 
 설정은 DB가 아니라 설정 파일 기본값 + 메모리라, 한 대(`memory`)면 재기동할 때 기본값으로 돌아갑니다. 등록 기록은 DB라 남습니다.
 
-**여러 대(`mock.shared-state=redis`)면** 설정과 결함을 Redis에서 나누며, 계약에서 달라지는 점은 아래 셋입니다(원리는 [README](https://github.com/Grandis-2/mock/blob/epic/NV-1/README.md) 「설계와 기술 특이점」 4, 띄우는 법은 [운영 · 시연 가이드](운영-시연-가이드) 2-6).
+**여러 대(`mock.shared-state=redis`)면** 설정과 결함을 Redis에서 나누며, 계약에서 달라지는 점은 아래 셋입니다(원리는 [README](https://github.com/Grandis-2/mock/blob/dev/README.md) 「설계와 기술 특이점」 4, 띄우는 법은 [운영 · 시연 가이드](운영-시연-가이드) 2-6).
 
 - **재기동해도 기본값으로 돌아가지 않고 공유된 설정을 따릅니다.**
 - 응답 헤더 `X-Mock-Config-Version`은 모든 서버에서 같은 설정이면 같은 버전입니다. 서버마다 다르면 아직 따라잡는 중입니다.

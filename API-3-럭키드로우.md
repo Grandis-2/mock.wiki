@@ -1,4 +1,4 @@
-> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「3. 럭키드로우」의 사본입니다(커밋 `f2ef751` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
+> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) 「3. 럭키드로우」의 사본입니다(커밋 `3d7490f` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
 **목차**
 
@@ -26,7 +26,7 @@
 | 줄 세우기 | 응모와 추첨은 **회차 행을 잠가** 한 줄로 섭니다. 같은 추첨 요청은 최소 한 번 전달과 worker 재전송 때문에 정상 흐름에서도 겹쳐 오는데, 그래야 한 번만 뽑고 나머지에는 처음 결과를 줍니다. 추첨 중에 응모가 하나 더 와도 센 수와 뽑은 대상이 어긋나지 않습니다(추첨 전에 오면 대상에 들고, 뒤에 오면 409 `DRAW_CLOSED`) |
 | 지연 · 실패 | 응모와 추첨에 등록과 같은 설정을 씁니다(1-5). 실패는 커밋 전이라 저장 · 추첨하지 않습니다. 회차 조회에는 넣지 않습니다. 키별 결함(응답 유실 · 느린 성공)은 걸지 않습니다 |
 | 결과 불명 | 5xx나 타임아웃이면 **조회 없이 같은 요청을 다시 보냅니다.** 응모(같은 `entryId`)와 추첨(같은 회차 · 같은 본문)은 재생되므로 두 번 쌓이거나 두 번 뽑히지 않습니다. 응모는 추첨 뒤에 다시 보내도 재생입니다. 등록의 키 조회 같은 API는 두지 않습니다 |
-| 저장 | `external_mock`의 `draws` · `draw_entries`([schema.sql](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/schema.sql), 운영은 `db/migrations`) |
+| 저장 | `external_mock`의 `draws` · `draw_entries`([schema.sql](https://github.com/Grandis-2/mock/blob/dev/docs/schema.sql), 운영은 `db/migrations`) |
 | 초기화 | `POST /external/reset`이 두 표도 비웁니다 |
 
 ## 3-1. 응모: POST /external/draw-entries

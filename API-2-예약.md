@@ -1,4 +1,4 @@
-> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) 「2. 예약」의 사본입니다(커밋 `f2ef751` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
+> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) 「2. 예약」의 사본입니다(커밋 `3d7490f` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
 **목차**
 
@@ -76,7 +76,7 @@ Idempotency-Key: 9f1c2d3e-4a5b-6c7d-8e9f-0a1b2c3d4e5f
 6. 등록을 커밋하고 201로 응답합니다. INSERT가 1062(중복 키)를 받으면 다른 요청(등록 · 취소)이 먼저 만든 것이므로 3단계부터 다시 합니다. ERD가 1062를 정상 분기로 정했습니다.
 7. `RESPONSE_LOST_AFTER_COMMIT` 결함이 걸려 있으면, 커밋한 뒤 유지 시간 동안 응답하지 않습니다(결과 불명).
 
-> 지연이 트랜잭션 밖이라 재생되는 요청도 지연을 한 번 겪습니다. 순서를 이렇게 둔 이유는 [README](https://github.com/Grandis-2/mock/blob/epic/NV-1/README.md) 「설계와 기술 특이점」 1에 있습니다.
+> 지연이 트랜잭션 밖이라 재생되는 요청도 지연을 한 번 겪습니다. 순서를 이렇게 둔 이유는 [README](https://github.com/Grandis-2/mock/blob/dev/README.md) 「설계와 기술 특이점」 1에 있습니다.
 
 ### Response
 

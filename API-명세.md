@@ -1,4 +1,4 @@
-> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md)의 사본입니다(커밋 `f2ef751` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
+> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md)의 사본입니다(커밋 `3d7490f` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
 | 문서 정보 | 내용 |
 | --- | --- |

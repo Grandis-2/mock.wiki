@@ -2,8 +2,8 @@
 
 | 페이지 | 정본(저장소) |
 | --- | --- |
-| [API 명세](API-명세) | [`docs/api.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/api.md) |
-| [운영 · 시연 가이드](운영-시연-가이드) | [`docs/operations.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/operations.md) |
-| [빌드 · 배포](빌드-배포) | [`docs/deploy.md`](https://github.com/Grandis-2/mock/blob/epic/NV-1/docs/deploy.md) |
+| [API 명세](API-명세) | [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) |
+| [운영 · 시연 가이드](운영-시연-가이드) | [`docs/operations.md`](https://github.com/Grandis-2/mock/blob/dev/docs/operations.md) |
+| [빌드 · 배포](빌드-배포) | [`docs/deploy.md`](https://github.com/Grandis-2/mock/blob/dev/docs/deploy.md) |
 
-> 위키는 읽기 편하게 옮겨 둔 **사본**입니다. 내용을 바꿀 때는 저장소 파일을 고치는 PR로 하고, 위키는 다시 옮겨 적습니다(커밋 `f2ef751` 기준).
+> 위키는 읽기 편하게 옮겨 둔 **사본**입니다. 내용을 바꿀 때는 저장소 파일을 고치는 PR로 하고, 위키는 다시 옮겨 적습니다(커밋 `3d7490f` 기준).
