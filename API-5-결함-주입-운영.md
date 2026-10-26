@@ -1,4 +1,4 @@
-> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) 「5. 결함 주입 · 운영」의 사본입니다(커밋 `3d7490f` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
+> 저장소 [`docs/api.md`](https://github.com/Grandis-2/mock/blob/dev/docs/api.md) 「5. 결함 주입 · 운영」의 사본입니다(커밋 `a2afedb` 기준). Mock API 계약의 정본은 저장소 파일입니다. 계약을 바꾸려면 저장소의 이 파일을 고치는 PR로 합니다.
 
 **목차**
 
@@ -6,6 +6,8 @@
 - [5-2. 기록 초기화: POST /external/reset](#5-2-기록-초기화-post-externalreset)
 
 결함 주입과 초기화는 **시험 · 시연용**입니다. Mock 자체가 시험용 서버라 인증이나 프로필로 따로 막지 않습니다. 그래서 공유 환경에 띄우면 주소를 아는 누구나 기록을 지울 수 있습니다.
+
+운영에서는 앞단 로드밸런서(ALB)가 설정 · 결함 주입 · 초기화(`/external/config` · `faults` · `reset`)를 **CloudFront를 거쳐 관리자 화면에서 온 요청**만 받고, 나머지는 403으로 막습니다. 관리자 화면의 `Referer`와 CloudFront가 붙이는 원본 확인 헤더(`X-Origin-Verify`)를 함께 봅니다. 원본 확인 헤더는 인프라가 넣는 값이라 부르는 쪽이 따로 보내지 않습니다. `Referer`는 흉내 낼 수 있어 인증이 아니라 실수로 부르는 것을 막는 장치입니다. worker는 로드밸런서를 거치지 않고 서비스 사이 연결로 부르므로 영향이 없습니다.
 
 결함은 DB가 아니라 메모리(`memory` 모드) 또는 Redis(`redis` 모드)에 둡니다. 한 번 발동하면 자동 해제되고 `reset`하면 사라집니다. redis 모드면 어느 서버에 걸든 모든 서버를 통틀어 한 번 발동하고, 재기동해도 남습니다.
 
